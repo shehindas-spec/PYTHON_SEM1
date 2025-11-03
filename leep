@@ -1,0 +1,6 @@
+styear = int(input("Enter the current year:"))
+scyear = int(input("Enter the ending year:"))
+for x in range(styear, scyear):
+    if(x%4==0 and x%100!=0) or (x%400==0):
+        print(x)
+
